@@ -1,6 +1,8 @@
 Feel free to edit this to provide information on how to collaborate on C5 content.
 
 ## Associating your Codio account with GitHub
+Video : https://vimeo.com/220215355
+
 You need to do this once only. This uploads the public key for your account (and for any Codio box that your create) to GitHub. This prevents you having to enter a user name and password whenever you have to push changes to GitHub.
 
 - In Codio, click on your user name in the bottom left of the main Codio dashboard.
