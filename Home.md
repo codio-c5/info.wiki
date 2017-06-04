@@ -27,7 +27,12 @@ If someone else has already set everything up, you should create your Codio proj
 - On the right hand side is a green button **Clone or download**. Click on it.
 - The little popup should be titled **Clone with SSH**. If it says **Clone with HTTPS** then click on the **Use SSH** link to the right.
 - Copy the link to the clipboard using the icon
-- 
+- Go to Codio and create a new project
+- In the Section 1 area, look for **Want more options? Click here** and then click on **click here**.
+- Click on the Import section if not already selected.
+- Paste in the url you copied from GitHub.
+- Create the project.
+- You can now make the changes to you project. Please refer to **The normal workflow** below to see how to push changes to the GitHub repo once you start editing the Codio project.
 
 ## The normal workflow
 Once you have your project set up and it is linked to the GitHub repo, you should follow these steps.
@@ -39,6 +44,11 @@ Once you have your project set up and it is linked to the GitHub repo, you shoul
 - Enter **git commit -am 'some useful text that summarises this commit**.
 - Enter **git pull** to pull in other people's changes. If you get a conflict warning, see the section below on how to resolve.
 - Enter **git push** to push your changes up to the GitHub repo.
+
+## Conflict Resolution
+It will happen that two people work on overlapping bits of text. In this case, Git will not know how to automatically resolve the conflict and you will need to help.
+
+I will add a video asap.
 
 
 
