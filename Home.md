@@ -1,7 +1,7 @@
 Feel free to edit this to provide information on how to collaborate on C5 content.
 
 ## Creating a brand new project
-I suggest that this is done by Anne always, although it is not strictly necessary.
+I suggest that this is done by Anne always, although it is not strictly necessary. It is only done once. If someone else has already created the new Codio project, then please refer to the section below **Creating a Codio project from a GitHub repo**.
 
 - Create a new project in Codio. I suggest you use the Python stack for the time being until we decide on a final stack. 
 - Edit the new project if you like (not necessary). 
@@ -17,5 +17,28 @@ I suggest that this is done by Anne always, although it is not strictly necessar
 - then **git commit -am 'some useful text that summarises this commit**. This adds all changes in all tarcked files to the repo.
 - Finally, enter **git push origin master --set-upstream**. This pushes the committed files to the GitHub repo.
 
-You can now carry on working. Please refer to 
+You can now carry on working in your Codio project (see **The normal workflow** below).
+
+## Creating a Codio project from a GitHub repo
+If someone else has already set everything up, you should create your Codio project from the GitHub repo and not by creating a new project within Codio.
+
+- Go to https://github.com/codio-c5
+- Locate the project that you want to work on in Codio and click on it.
+- On the right hand side is a green button **Clone or download**. Click on it.
+- The little popup should be titled **Clone with SSH**. If it says **Clone with HTTPS** then click on the **Use SSH** link to the right.
+- Copy the link to the clipboard using the icon
+- 
+
+## The normal workflow
+Once you have your project set up and it is linked to the GitHub repo, you should follow these steps.
+
+- Open a terminal window
+- Start working on your Codio project
+- After doing a chunk of work, you should commit and push your changes. Don't wait days to do this. Do it regularly!!!
+- Enter **git add -A** to add any new files you may have created.
+- Enter **git commit -am 'some useful text that summarises this commit**.
+- Enter **git pull** to pull in other people's changes. If you get a conflict warning, see the section below on how to resolve.
+- Enter **git push** to push your changes up to the GitHub repo.
+
+
 
