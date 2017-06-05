@@ -14,6 +14,7 @@ You need to do this once only. This uploads the public key for your account (and
 
 ## Creating a brand new project
 Video : https://vimeo.com/220290422
+
 I suggest that this is done by Anne always, although it is not strictly necessary. It is only done once. If someone else has already created the new Codio project, then please refer to the section below **Creating a Codio project from a GitHub repo**.
 
 - Create a new project in Codio. I suggest you use the Python stack for the time being until we decide on a final stack. 
@@ -34,6 +35,7 @@ You can now carry on working in your Codio project (see **The normal workflow** 
 
 ## Creating a Codio project from a GitHub repo
 Video : https://vimeo.com/220290441
+
 If someone else has already set everything up, you should create your Codio project from the GitHub repo and not by creating a new project within Codio.
 
 - Go to https://github.com/codio-c5
@@ -50,6 +52,7 @@ If someone else has already set everything up, you should create your Codio proj
 
 ## The normal workflow
 VIdeo : https://vimeo.com/220290405
+
 Once you have your project set up and it is linked to the GitHub repo, you should follow these steps.
 
 - Open a terminal window
