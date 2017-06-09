@@ -69,4 +69,6 @@ It will happen that two people work on overlapping bits of text. In this case, G
 I will add a video asap.
 
 
+## Fixing the permissions error when pushing/pulling
+Please see this video : https://screencast.com/t/womQk3DICQ
 
